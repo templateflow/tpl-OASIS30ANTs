@@ -1,0 +1,26 @@
+2.0.0 2026-12-10
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 17 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: res blocks follow the file names and the image headers;
+    BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License CC-BY-4.0 (was 'CC BY 4.0'); LICENSE holds the text of
+    CC-BY-4.0.
+  - template_description.json: Name corrected.
+  - New files: LICENSE, README.md, tpl-OASIS30ANTs_participants.json.
+
+## Wed Dec  9 00:00:00 2026 - label storage; codes
+The two segmentations (desc-4 and desc-6, the joint-fusion tissue labels) hold the integers of the
+ANTs OASIS-30 template again (Oasis.zip of the figshare article
+https://doi.org/10.6084/m9.figshare.915436.v2: T_template0_glm_4labelsJointFusion.nii.gz and
+T_template0_glm_6labelsJointFusion.nii.gz), stored as int16 without scaling by
+scripts/restore_labels.py. The previous copies stored them as uint8 with a scale factor (scl_slope
+4/255 and 6/255), so they read up to 0.012 off the labels and truncation moved labels; rounded,
+they give the same voxels as now.
+The sform and qform of all 14 images now carry code 5 (template) instead of 2 (aligned); the other
+12 images keep their data bit for bit (scripts/set_xform_codes.py changes only those two header
+fields).
+
+1.0.0 2018-12-15
+
+  - Initial release

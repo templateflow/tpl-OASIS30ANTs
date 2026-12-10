@@ -1,0 +1,22 @@
+{
+  "participant_id": {
+    "Description": "The participant: sub- and the letters and digits of source_id."
+  },
+  "source_id": {
+    "Description": "The identifier of the participant in the source data."
+  },
+  "age": {
+    "Description": "The age of the participant.",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "The sex of the participant.",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "images": {
+    "Description": "How many of the images averaged into the template are of this participant (2: both OASIS-1 sessions, MR1 and MR2)."
+  }
+}
