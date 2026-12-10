@@ -1,10 +1,10 @@
 old_path	new_path
-template_sample.tsv	tpl-OASIS30ANTs_participants.tsv
+template_sample.tsv	n/a
 tpl-OASIS30ANTs_res-01_T1w.nii.gz	tpl-OASIS30ANTs_res-1_T1w.nii.gz
 tpl-OASIS30ANTs_res-01_desc-4_dseg.nii.gz	tpl-OASIS30ANTs_res-1_desc-tissues4_dseg.nii.gz
-tpl-OASIS30ANTs_res-01_desc-4_dseg.tsv	tpl-OASIS30ANTs_desc-tissues4_dseg.tsv
+tpl-OASIS30ANTs_res-01_desc-4_dseg.tsv	n/a
 tpl-OASIS30ANTs_res-01_desc-6_dseg.nii.gz	tpl-OASIS30ANTs_res-1_desc-tissues6_dseg.nii.gz
-tpl-OASIS30ANTs_res-01_desc-6_dseg.tsv	tpl-OASIS30ANTs_desc-tissues6_dseg.tsv
+tpl-OASIS30ANTs_res-01_desc-6_dseg.tsv	n/a
 tpl-OASIS30ANTs_res-01_desc-BrainCerebellumExtraction_mask.nii.gz	tpl-OASIS30ANTs_res-1_desc-BrainCerebellumExtraction_mask.nii.gz
 tpl-OASIS30ANTs_res-01_desc-BrainCerebellumRegistration_mask.nii.gz	tpl-OASIS30ANTs_res-1_desc-BrainCerebellumRegistration_mask.nii.gz
 tpl-OASIS30ANTs_res-01_desc-brain_T1w.nii.gz	tpl-OASIS30ANTs_res-1_desc-brain_T1w.nii.gz
