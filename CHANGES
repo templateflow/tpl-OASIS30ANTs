@@ -6,7 +6,7 @@
     BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
   - Licenses: License CC-BY-4.0 (was 'CC BY 4.0'); LICENSE holds the text of
     CC-BY-4.0.
-  - template_description.json: Name corrected.
+  - template_description.json: Authors, Name corrected.
   - New files: LICENSE, README.md, tpl-OASIS30ANTs_participants.json.
 
 ## Wed Dec  9 00:00:00 2026 - label storage; codes
